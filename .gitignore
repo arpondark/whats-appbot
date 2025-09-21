@@ -1,0 +1,7 @@
+
+node_modules/
+.env
+.DS_Store
+contacts.xlsx
+*.log
+.wwebjs_cache
